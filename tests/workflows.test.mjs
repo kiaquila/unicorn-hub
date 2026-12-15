@@ -41,7 +41,7 @@ test("dependency policy remains inside the existing PR Guard context", () => {
   assert.match(workflow, /check-dependency-policy\.mjs --sync-python/);
   assert.match(workflow, /pnpm\/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115/);
   assert.match(workflow, /version: 10\.34\.5/);
-  assert.match(workflow, /astral-sh\/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d/);
+  assert.match(workflow, /astral-sh\/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951/);
   assert.doesNotMatch(workflow, /^  dependency-policy:/m);
 });
 
