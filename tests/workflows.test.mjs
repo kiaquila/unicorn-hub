@@ -53,8 +53,8 @@ test("OSV workflow is blocking and retains all activation triggers", () => {
   assert.match(workflow, /workflow_dispatch:/);
   assert.match(workflow, /name: osv-scan/);
   assert.match(workflow, /--fail-on-vuln=true/);
-  assert.match(workflow, /osv-scanner-action@32d3cd482bdadfb38b186c0ad1b031902d55d932/);
-  assert.match(workflow, /osv-reporter-action@32d3cd482bdadfb38b186c0ad1b031902d55d932/);
+  assert.match(workflow, /osv-scanner-action@a2b667c3c1f146327c5e3ec33cc24173895ae77e/);
+  assert.match(workflow, /osv-reporter-action@a2b667c3c1f146327c5e3ec33cc24173895ae77e/);
 });
 
 test("installed workflow filter routes created/edited native evidence to the trusted runtime", () => {
